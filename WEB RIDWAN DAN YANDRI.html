@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesona Nusantara: 38 Provinsi Indonesia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Diletakkan di sini */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #00ADB5; /* Warna utama #00ADB5 */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .grid-wisata {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card-wisata {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative; /* Penting untuk pop-up */
+        }
+
+        .card-wisata:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-wisata img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-content h3 {
+            color: #00ADB5;
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .card-content p {
+            font-size: 0.9em;
+            color: #555;
+            margin: 0;
+        }
+
+        /* --- Simulasi Pop-up menggunakan Hover (CSS Only) --- */
+        .popup-info {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 173, 181, 0.95); /* Warna #00ADB5 dengan transparansi */
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none; /* Agar tidak menghalangi klik di bawahnya */
+            padding: 20px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            flex-direction: column;
+        }
+
+        .card-wisata:hover .popup-info {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        
+        .popup-info h4 {
+            margin-top: 0;
+        }
+        /* --- Akhir Simulasi Pop-up --- */
+        
+        /* Footer */
+        footer {
+            background-color: #393E46;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌏 Pesona Nusantara: Informasi Wisata Indonesia 🇮🇩</h1>
+    </header>
+
+    <div class="container">
+        <h2>Jelajahi Keindahan Wisata Paling Terkenal 10 Provinsi di Indonesia</h2>
+        <p>Arahkan kursor Anda ke setiap provinsi untuk melihat sekilas objek wisatanya!</p>
+        
+        <div class="grid-wisata">
+            <div class="card-wisata">
+                <img src="gambarmasjidraya2.jpg" alt="Wisata Aceh">
+                <div class="card-content">
+                    <h3>1. Aceh (Nanggroe Aceh Darussalam)</h3>
+                    <p>Ikon: Masjid Raya Baiturrahman</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info Aceh</h4>
+                    <p>Dibangun pertama kali pada 1612, masjid ini mengalami pembakaran oleh Belanda pada 1873, namun kemudian dibangun kembali dan telah mengalami beberapa kali perluasan. Keunikan masjid ini juga terletak pada arsitekturnya yang kokoh dan dirancang tahan bencana. </p>
+                </div>
+            </div>
+
+            <div class="card-wisata">
+                <img src="gambardanautoba.jpg" alt="Wisata Sumatera Utara">
+                <div class="card-content">
+                    <h3>2. Sumatera Utara</h3>
+                    <p>Ikon: Danau Toba</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info Sumatera Utara</h4>
+                    <p>Danau Toba adalah danau vulkanik terbesar di dunia yang terletak di Sumatera Utara, terbentuk dari letusan supervulkan sekitar 74.000 tahun lalu. Danau ini memiliki luas lebih dari 1.145 km².</p>
+                </div>
+            </div>
+            
+            <div class="card-wisata">
+                <img src="gambarjamgadang.jpg" alt="Wisata Sumatera Barat">
+                <div class="card-content">
+                    <h3>3. Sumatera Barat</h3>
+                    <p>Ikon: Jam Gadang, Bukittinggi</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info Sumatera Barat</h4>
+                    <p>Menara jam bersejarah di Bukittinggi, Sumatera Barat, yang menjadi ikon kota dan simbol kebanggaan masyarakat Minangkabau. Dibangun pada tahun 1926, menara ini memiliki jam besar di keempat sisinya, arsitektur unik dengan atap berbentuk gonjong rumah adat Minangkabau.</p>
+                </div>
+            </div>
+
+            <div class="card-wisata">
+                <img src="gambarmasjidannur2.jpg" alt="Wisata Riau">
+                <div class="card-content">
+                    <h3>4. Riau</h3>
+                    <p>Ikon: Masjid Raya An-Nur</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info Riau</h4>
+                    <p>masjid agung di Pekanbaru, Riau, yang sering disebut "Taj Mahal dari Indonesia" karena arsitekturnya yang megah dan indah. Dibangun pada tahun 1962-1968, masjid ini memiliki perpaduan arsitektur Melayu, Arab, Turki, dan India, dengan kapasitas sekitar 4.500 jemaah.</p>
+                </div>
+            </div>
+            
+             <div class="card-wisata">
+                <img src="gambarpulaubintan2.jpg" alt="Wisata Kepulauan Riau">
+                <div class="card-content">
+                    <h3>5. Kepulauan Riau</h3>
+                    <p>Ikon: Pulau Bintan</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info Kepulauan Riau</h4>
+                    <p>Pulau terbesar di Kepulauan Riau, Indonesia, yang terkenal sebagai tujuan wisata populer karena pantainya yang indah, resor mewah, dan kedekatannya dengan Singapura. Selain pariwisata, Bintan juga memiliki potensi perikanan, pertanian (bauksit), dan kaya akan budaya dengan sejarah panjang.</p>
+                </div>
+            </div>
+
+            <div class="card-wisata">
+                <img src="gambarmonas.jpg" alt="Wisata DKI Jakarta">
+                <div class="card-content">
+                    <h3>6. DKI Jakarta</h3>
+                    <p>Ikon: Monas</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info DKI Jakarta</h4>
+                    <p>Monumen peringatan setinggi 132 meter di Jakarta Pusat yang dibangun untuk mengenang perjuangan kemerdekaan Indonesia. Monas diresmikan pada 12 Juli 1975 dan dibuka untuk umum setiap hari, kecuali hari Senin.</p>
+                </div>
+            </div>
+            
+            <div class="card-wisata">
+                <img src="gambarcandiborobudur.jpg" alt="Wisata DI Yogyakarta">
+                <div class="card-content">
+                    <h3>7. DI Yogyakarta</h3>
+                    <p>Ikon: Candi Borobudur</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info DI Yogyakarta</h4>
+                    <p>Monumen Buddha terbesar di dunia dan Situs Warisan Dunia UNESCO yang terletak di Magelang, Jawa Tengah, Indonesia. Dibangun sekitar abad ke-9 Masehi oleh Dinasti Syailendra, candi ini adalah simbol arsitektur dan seni Buddha yang megah.</p>
+                </div>
+            </div>
+            
+            <div class="card-wisata">
+                <img src="gambarpuratanahlot.jpg" alt="Wisata Bali">
+                <div class="card-content">
+                    <h3>8. Bali</h3>
+                    <p>Ikon: Pura Tanah Lot</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info Bali</h4>
+                    <p>Pura Hindu yang ikonik di Bali, terletak di atas batu karang besar di laut. Nama "Tanah Lot" berarti "tanah di laut", yang menggambarkan lokasinya yang unik. Pura ini didirikan oleh Danghyang Nirartha pada abad ke-16, didedikasikan untuk dewa laut, dan terkenal karena pemandangan matahari terbenam yang spektakuler.</p>
+                </div>
+            </div>
+            
+            <div class="card-wisata">
+                <img src="gambarrajaampat.webp" alt="Wisata Papua Barat Daya">
+                <div class="card-content">
+                    <h3>10. Papua Barat Daya</h3>
+                    <p>Ikon: Raja Ampat</p>
+                </div>
+                <div class="popup-info">
+                    <h4>Info Papua Barat Daya</h4>
+                    <p>Gugusan pulau di Papua Barat Daya, terkenal sebagai surga keanekaragaman hayati laut tertinggi di dunia dengan air jernih dan pemandangan karst yang unik. Terdiri dari empat pulau besar (Waigeo, Salawati, Batanta, dan Misool) dan lebih dari 1.500 pulau kecil.</p>
+                </div>
+            </div>
+            
+            </div>
+    </div>
+
+    <footer>
+        <p>Proyek Informasi Wisata Nusantara | Dibuat oleh: Yandri Tonapa dan Ridwan</p>
+        <p>&copy; 2025 Pesona Nusantara</p>
+    </footer>
+
+</body>
+</html>
